@@ -1,5 +1,6 @@
 To configure a world, open the 'worlds.yml' file inside the SWM config folder. Here is an example of a worlds.yml file:
-```worlds:
+```
+worlds:
     slimeworld:
         source: file
         loadOnStartup: false
