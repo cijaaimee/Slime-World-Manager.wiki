@@ -8,6 +8,7 @@ Thank you for choosing SWM. If you have a question, check out the FAQ section!
 
 ## Configuration
 * [Setting up the data sources](https://github.com/Grinderwolf/Slime-World-Manager/wiki/Setting-up-the-data-sources)
+* Converting traditional worlds into the SRF
 * Configuring worlds
 
 ## API usage
