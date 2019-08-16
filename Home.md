@@ -11,8 +11,8 @@ Thank you for choosing SWM. If you have a question, check out the FAQ section!
 * [Converting traditional worlds into the SRF](https://github.com/Grinderwolf/Slime-World-Manager/wiki/Converting-traditional-worlds-into-the-SRF)
 * [Configuring worlds](https://github.com/Grinderwolf/Slime-World-Manager/wiki/Configuring-worlds)
 
-## API usage
-* Adding SWM-API to your classpath
+## Using the API
+* Setting up your classpath
 * Loading a world
 * Migrating a world
 * Importing a world
