@@ -12,7 +12,7 @@ Thank you for choosing SWM. If you have a question, check out the FAQ section!
 * [Configuring worlds](https://github.com/Grinderwolf/Slime-World-Manager/wiki/Configuring-worlds)
 
 ## Using the API
-* Setting up your classpath
+* [Adding the API as a Maven dependency](https://github.com/Grinderwolf/Slime-World-Manager/wiki/Adding-the-API-as-a-Maven-dependency)
 * Loading a world
 * Migrating a world
 * Importing a world
