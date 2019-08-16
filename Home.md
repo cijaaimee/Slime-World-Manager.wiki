@@ -1,6 +1,6 @@
 # Welcome to the Slime World Manager wiki!
 
-Thanks for choosing SWM. If you have a question, check out the FAQ section!
+Thank you for choosing SWM. If you have a question, check out the FAQ section!
 
 ## Getting started
 * [Installing Slime World Manager](https://github.com/Grinderwolf/Slime-World-Manager/wiki/Installing-Slime-World-Manager)
