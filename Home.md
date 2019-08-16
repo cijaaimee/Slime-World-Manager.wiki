@@ -15,5 +15,5 @@ Thank you for choosing SWM. If you have a question, check out the FAQ section!
 * [Adding the API as a Maven dependency](https://github.com/Grinderwolf/Slime-World-Manager/wiki/Adding-the-API-as-a-Maven-dependency)
 * [Loading a world](https://github.com/Grinderwolf/Slime-World-Manager/wiki/Loading-a-world)
 * [Migrating a world](https://github.com/Grinderwolf/Slime-World-Manager/wiki/Migrating-a-world)
-* Importing a world
+* [Importing a world](https://github.com/Grinderwolf/Slime-World-Manager/wiki/Importing-a-world)
 * Using other data sources
