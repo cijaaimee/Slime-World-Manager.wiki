@@ -1,0 +1,18 @@
+# Welcome to the Slime World Manager wiki!
+
+If you have a question, check out the FAQ section!
+
+## Getting started
+* Installing Slime World Manager
+* Commands and permissions
+
+## Configuration
+* Setting up the data sources
+* Configuring worlds
+
+## API usage
+* Adding SWM-API to your classpath
+* Loading a world
+* Migrating a world
+* Importing a world
+* Using other data sources
