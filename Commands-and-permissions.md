@@ -4,6 +4,7 @@
 | /swm version | Shows the plugin version | None |
 | /swm goto <world> [player] | Teleports yourself or other into a world | swm.goto |
 | /swm load <world> | Loads a world from the config file | swm.loadworld |
+| /swm create <world> <data-source> | Creates an empty world and saves it | swm.createworld |
 | /swm unload <world> | Unloads a world | swm.unloadworld |
 | /swm unlock <world> [data-source] | Unlocks a world <ins>(should only be used when the automatic unlock fails)</ins> | swm.unloadworld |
 | /swm list [slime] [page] | Lists all worlds. To only list slime worlds, use the 'slime' argument | swm.worldlist |
