@@ -20,6 +20,10 @@ Thank you for choosing SWM. If you have a question, check out the FAQ section!
 
 ## FAQ
 
+* Which Spigot versions is this compatible with?
+
+Currently, SWM can run on any Spigot version from 1.8.8 up to 1.14.4.
+
 * Can I override the default world?
 
 Yes, you can! However, that requires doing some extra steps. Take a look at the [Installing Slime World Manager](https://github.com/Grinderwolf/Slime-World-Manager/wiki/Installing-Slime-World-Manager) page.
