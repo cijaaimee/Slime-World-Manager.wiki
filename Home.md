@@ -4,6 +4,7 @@ Thank you for choosing SWM. If you have a question, check out the FAQ section!
 
 ## Getting started
 * [Installing Slime World Manager](https://github.com/Grinderwolf/Slime-World-Manager/wiki/Installing-Slime-World-Manager)
+* [Using Slime World Manager](https://github.com/Grinderwolf/Slime-World-Manager/wiki/Using-Slime-World-Manager)
 * [Commands and permissions](https://github.com/Grinderwolf/Slime-World-Manager/wiki/Commands-and-permissions)
 
 ## Configuration
