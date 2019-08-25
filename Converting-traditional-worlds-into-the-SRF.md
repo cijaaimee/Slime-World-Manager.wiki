@@ -2,7 +2,7 @@ To be able to load a world with SWM, you have to convert it to the SRF. There ar
 ## Using the in-game command (recommended)
 1. Place your world inside your server's root directory.
 2. Make sure the world is unloaded. Loaded worlds cannot be converted.
-3. Run the command /swm import <your-world-folder> <data-source> [new-world-name]. If you want the world to have the same name as the world folder, simply ignore the _[new-world-name]_ argument.
+3. Run the command `/swm import <your-world-folder> <data-source> [new-world-name]`. If you want the world to have the same name as the world folder, simply ignore the _[new-world-name]_ argument.
 4. Done! The world is now inside the data source you've provided.
 
 ## Using the importer tool
