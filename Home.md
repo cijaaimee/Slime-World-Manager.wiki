@@ -36,3 +36,9 @@ That's because you haven't followed the extra steps needed for Spigot 1.14 corre
 * Is SWM compatible with Multiverse-Core?
 
 Multiverse-Core detects SWM worlds as unloaded, as it cannot find the world directory, and then just ignores them. Although there should be no issues, MV commands won't work with SWM worlds.
+
+* What's the world size limit?
+
+The Slime Region Format can handle up a 46340x4630 chunk area. That's the maximum size that SWM can _theoretically_ handle, given enough memory. However, having a world so big is not recommended at all.
+
+There's not an specific value that you shouldn't exceed _- except for the theoretical limit, of course_. SWM keeps a copy of all the chunks loaded in memory until the world is unloaded, so the more chunks you have, the bigger the ram usage is. How far you want to go depends on how much ram you are willing to let SWM use. Moreover, the ram usage per chunk isn't a constant value, as it depends on the actual data stored in the chunk.
