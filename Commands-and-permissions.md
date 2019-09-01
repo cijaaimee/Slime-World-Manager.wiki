@@ -37,7 +37,7 @@ Description: lists all worlds, including loaded non-SRF worlds. If you use the `
 ### /swm dslist
 Permission required: `swm.dslist`<br>
 Usage: `/swm list <data-source> [page]`<br>
-Since version: 1.2.0.<br>
+Since version: 2.0.0.<br>
 Description: lists all worlds contained inside a specified data source. Note that this command doesn't just list the worlds that are inside the config file, but every world inside the data source.
 
 ## World Creation and Loading commands
@@ -56,7 +56,7 @@ Description: Loads a world from the config file. Remember to configure the world
 ### /swm load-template
 Permission required: `swm.loadworld.template`<br>
 Usage: `/swm load-template <template-world> <world>`<br>
-Since version: 1.2.0.<br>
+Since version: 2.0.0.<br>
 Description: Creates a clone of the provided template world. This can be used to create many copies of the same world. 
 
 **Cloned worlds are temporary, and they will never be actually stored anywhere, so any changes to them will be lost once the server is shut down.**
@@ -64,7 +64,7 @@ Description: Creates a clone of the provided template world. This can be used to
 ### /swm create
 Permission required: `swm.createworld`<br>
 Usage: `/swm create <world> <data-source>`<br>
-Since version: 1.2.0.<br>
+Since version: 1.1.0.<br>
 Description: Creates an empty world and stores it in the provided data source. This command will also automatically save the world in the config file.
 
 ### /swm unload
