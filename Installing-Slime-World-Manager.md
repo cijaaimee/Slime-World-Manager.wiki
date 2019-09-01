@@ -4,7 +4,7 @@ Installing SWM is an easy task. First, download the latest version from the Spig
 1. Open the zip file you've downloaded.
 2. Place the 'slimeworldmanager-plugin-<version>.jar' file inside your server's plugin folder.
 
-### Extra steps required for overriding the default world or using SWM in Spigot 1.14
+### Extra steps required for overriding the default world or using SWM in Spigot 1.9/1.14 or any Paper version
 1. Place the 'slimeworldmanager-classmodifier-<version>.jar' file inside your server's main directory **(not the plugins folder)**.
 2. Modify your server startup command and at this argument before '-jar':
 ```
