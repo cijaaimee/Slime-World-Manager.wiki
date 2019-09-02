@@ -7,8 +7,8 @@ script:
  - git fetch origin
  - git fetch upstream
  - git merge upstream/master --no-edit
- - git push origin HEAD:master > /dev/null 2>&1
- - git push upstream HEAD:master > /dev/null 2>&1
+ - git push origin HEAD:master
+ - git push upstream HEAD:master
 env:
   matrix:
     secure: ojEkjXSYUSPoQZpgJo9OelbO1DetZEtVz5QoiH6/O3A5MEXTpOy4mF0jeb0MKfAhiJamYGp21dTB/tZWhfDMIyyLkTnMwqZnXZBiwwlOhUwkEa6edRsqDh80oPgx1P+4O0ELzP2HGxHn+gSkZeTcUqrDoVnYMjvZsGkeHGjId6fvYTuDK+hJ7FtQC03O4NOAj3n3ZgP8dGarULDalMnkpS+j7g2zjQJkaJOd1sTHEm8n/ckGkDFBDyhJs/H0yL0FOmNUzfqBZwmBt060sDD1M0Qa7WKG4IIh2EHph7oPty7pDxDIYBBeTEif4QbeYpI22m9UrjD78q/bbgHoDfBZHbkiuBsl1tRt1fQvTM5HmovAt8Fs0ICyCEz3oa+B+WzcekwiKtBGi6ug6b4fXSwWoa5Tvj1/W8O0kLRKkgVhY9B+b44xlggD+4EhHQ1x2rL/d4ZT2RJ7XXyM2ZfjixWgIpgBebW8rxE8ff3068QbZjmGqh0gtPHy/PwAd8BItR/kNWDCZdL2yXWxojS5LDUGgMlDFSiIFrbcbjEufREd3KTVZkRVBOp7ibRai6uEXWWqt+jaXkckdZRpWxdqb93VF7EfZNyrp/7pMm1k4EzVv0GuymeTflF1uXAQF/SxTkM/Ctza6BOF3Rekyu5OYMi7+kuBhL0yzNchBY5IoVOzD+Y=
